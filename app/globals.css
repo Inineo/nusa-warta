@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 247 247 246; --surface: 255 255 255; --ink: 28 28 28; --mute: 107 107 107;
+  --line: 229 229 227; --accent: 29 78 216; --on: 255 255 255; --soft: 237 242 255;
+}
+.dark {
+  --bg: 18 18 18; --surface: 26 26 26; --ink: 236 236 236; --mute: 154 154 154;
+  --line: 44 44 44; --accent: 126 160 255; --on: 16 16 16; --soft: 27 36 64;
+}
+body { @apply bg-bg font-sans text-base text-ink antialiased; }
+:focus-visible { @apply outline-2 outline-offset-2 outline-accent; }
